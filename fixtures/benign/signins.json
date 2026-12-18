@@ -1,0 +1,36 @@
+{
+  "value": [
+    {
+      "id": "n-s1",
+      "createdDateTime": "2026-12-18T09:00:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 0
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "n-s2",
+      "createdDateTime": "2026-12-18T09:05:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "203.0.113.30",
+      "status": {
+        "errorCode": 0
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    }
+  ]
+}

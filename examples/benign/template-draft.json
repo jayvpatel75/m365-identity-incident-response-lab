@@ -1,0 +1,26 @@
+{
+  "executive_summary": "Review the account-scoped leads against original evidence. Compromise is unconfirmed.",
+  "observations": [
+    {
+      "subject": "subject-1",
+      "text": "External inbox forwarding configured",
+      "evidence_ids": [
+        "E0001"
+      ]
+    },
+    {
+      "subject": "subject-1",
+      "text": "Successful sign-ins from distinct IPs within 15 minutes",
+      "evidence_ids": [
+        "E0002",
+        "E0003"
+      ]
+    }
+  ],
+  "hypotheses": [
+    "Authorized activity or account compromise; obtain supporting evidence."
+  ],
+  "next_steps": [
+    "Review source evidence and confirm changes with the account owner."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "E0001": {
+    "event_id": "audit:b-forward",
+    "subject": "alex@example.test"
+  },
+  "E0002": {
+    "event_id": "audit:b-delegate",
+    "subject": "finance@example.test"
+  },
+  "E0003": {
+    "event_id": "signin:b-s1",
+    "subject": "alex@example.test"
+  },
+  "E0004": {
+    "event_id": "signin:b-s2",
+    "subject": "alex@example.test"
+  },
+  "E0005": {
+    "event_id": "audit:b-access",
+    "subject": "alex@example.test"
+  }
+}

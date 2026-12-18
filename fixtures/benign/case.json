@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "tenant": "11111111-1111-4111-8111-111111111111",
+  "accepted_domains": [
+    "example.test"
+  ],
+  "analyst_context": "Synthetic analyst context: approved VPN change and external archiving. Both anomalies remain visible for authorization review. No access event or sequence finding expected."
+}

@@ -1,0 +1,26 @@
+{
+  "notice": "Investigation leads only. Authorization and compromise are unverified.",
+  "findings": [
+    {
+      "rule_id": "M365-003",
+      "title": "Successful sign-ins from distinct IPs within 15 minutes",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0001",
+        "E0002"
+      ]
+    },
+    {
+      "rule_id": "M365-004",
+      "title": "Repeated failed authentication within 10 minutes",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0003",
+        "E0004",
+        "E0005",
+        "E0006",
+        "E0007"
+      ]
+    }
+  ]
+}

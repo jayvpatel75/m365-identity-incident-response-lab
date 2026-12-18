@@ -1,0 +1,22 @@
+{
+  "notice": "Investigation leads only. Authorization and compromise are unverified.",
+  "findings": [
+    {
+      "rule_id": "M365-001",
+      "title": "External inbox forwarding configured",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0001"
+      ]
+    },
+    {
+      "rule_id": "M365-003",
+      "title": "Successful sign-ins from distinct IPs within 15 minutes",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0002",
+        "E0003"
+      ]
+    }
+  ]
+}

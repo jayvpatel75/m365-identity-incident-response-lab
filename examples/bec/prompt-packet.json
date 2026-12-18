@@ -1,0 +1,40 @@
+{
+  "notice": "Investigation leads only. Authorization and compromise are unverified.",
+  "findings": [
+    {
+      "rule_id": "M365-001",
+      "title": "External inbox forwarding configured",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0001"
+      ]
+    },
+    {
+      "rule_id": "M365-002",
+      "title": "Mailbox delegate permission added",
+      "subject": "subject-2",
+      "evidence_ids": [
+        "E0002"
+      ]
+    },
+    {
+      "rule_id": "M365-003",
+      "title": "Successful sign-ins from distinct IPs within 15 minutes",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0003",
+        "E0004"
+      ]
+    },
+    {
+      "rule_id": "M365-005",
+      "title": "Sign-in followed by forwarding and mailbox access",
+      "subject": "subject-1",
+      "evidence_ids": [
+        "E0004",
+        "E0001",
+        "E0005"
+      ]
+    }
+  ]
+}

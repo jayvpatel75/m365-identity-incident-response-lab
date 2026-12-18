@@ -1,0 +1,25 @@
+{
+  "bec": {
+    "events": 5,
+    "findings": [
+      ["M365-001", "alex@example.test", ["audit:b-forward"]],
+      ["M365-002", "finance@example.test", ["audit:b-delegate"]],
+      ["M365-003", "alex@example.test", ["signin:b-s1", "signin:b-s2"]],
+      ["M365-005", "alex@example.test", ["signin:b-s2", "audit:b-forward", "audit:b-access"]]
+    ]
+  },
+  "session-abuse": {
+    "events": 7,
+    "findings": [
+      ["M365-003", "alex@example.test", ["signin:s-good1", "signin:s-good2"]],
+      ["M365-004", "alex@example.test", ["signin:s-f0", "signin:s-f1", "signin:s-f2", "signin:s-f3", "signin:s-f4"]]
+    ]
+  },
+  "benign": {
+    "events": 4,
+    "findings": [
+      ["M365-001", "alex@example.test", ["audit:n-forward"]],
+      ["M365-003", "alex@example.test", ["signin:n-s1", "signin:n-s2"]]
+    ]
+  }
+}

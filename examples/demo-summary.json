@@ -1,0 +1,17 @@
+{
+  "bec": {
+    "events": 5,
+    "findings": 4,
+    "warnings": []
+  },
+  "session-abuse": {
+    "events": 7,
+    "findings": 2,
+    "warnings": []
+  },
+  "benign": {
+    "events": 4,
+    "findings": 2,
+    "warnings": []
+  }
+}

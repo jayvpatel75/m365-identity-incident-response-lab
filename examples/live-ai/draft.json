@@ -1,0 +1,53 @@
+{
+  "mode": "ollama",
+  "model": "mistral:latest",
+  "review_status": "unreviewed; citation checks do not establish factual accuracy",
+  "draft": {
+    "executive_summary": "Preliminary findings suggest potential security concerns related to account permissions and unusual activity patterns in subject-1 and subject-2's Microsoft 365 accounts. Further investigation is required to confirm any unauthorized access or compromise.",
+    "hypotheses": [
+      "Possible configuration changes by an unauthorized party in subject-1's account",
+      "Potential delegation of account access to unverified parties in subject-2's account",
+      "Possible correlation between sign-in activities and account access changes in subject-1's account",
+      "Unusual sign-in patterns from distinct IPs within a short timeframe for subject-1's account"
+    ],
+    "next_steps": [
+      "Review and verify the configuration of external inbox forwarding for subject-1",
+      "Investigate the addition of mailbox delegates for subject-2",
+      "Analyze the sequence of events between sign-ins and account access changes for subject-1",
+      "Examine the sign-in patterns and IP addresses for subject-1"
+    ],
+    "observations": [
+      {
+        "subject": "subject-1",
+        "text": "External inbox forwarding has been configured",
+        "evidence_ids": [
+          "E0001"
+        ]
+      },
+      {
+        "subject": "subject-1",
+        "text": "Successful sign-ins from distinct IPs within 15 minutes",
+        "evidence_ids": [
+          "E0003",
+          "E0004"
+        ]
+      },
+      {
+        "subject": "subject-1",
+        "text": "Sign-in followed by forwarding and mailbox access",
+        "evidence_ids": [
+          "E0004",
+          "E0001",
+          "E0005"
+        ]
+      },
+      {
+        "subject": "subject-2",
+        "text": "Mailbox delegate permission added",
+        "evidence_ids": [
+          "E0002"
+        ]
+      }
+    ]
+  }
+}

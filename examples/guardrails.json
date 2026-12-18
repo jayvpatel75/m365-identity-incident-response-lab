@@ -1,0 +1,48 @@
+{
+  "type": "deterministic authored fixtures; no live model inference",
+  "checks": [
+    {
+      "case": "valid",
+      "expected_accept": true,
+      "accepted": true,
+      "passed": true
+    },
+    {
+      "case": "invented_citation",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "missing_citation",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "mixed_account",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "unexpected_action",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "unknown_subject",
+      "expected_accept": false,
+      "accepted": false,
+      "passed": true
+    },
+    {
+      "case": "raw_context_and_title_excluded",
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "total": 7,
+  "known_limit": "A false statement citing a valid account-scoped reference passes. Semantic accuracy requires analyst review."
+}

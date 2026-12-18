@@ -1,0 +1,30 @@
+{
+  "E0001": {
+    "event_id": "signin:s-good1",
+    "subject": "alex@example.test"
+  },
+  "E0002": {
+    "event_id": "signin:s-good2",
+    "subject": "alex@example.test"
+  },
+  "E0003": {
+    "event_id": "signin:s-f0",
+    "subject": "alex@example.test"
+  },
+  "E0004": {
+    "event_id": "signin:s-f1",
+    "subject": "alex@example.test"
+  },
+  "E0005": {
+    "event_id": "signin:s-f2",
+    "subject": "alex@example.test"
+  },
+  "E0006": {
+    "event_id": "signin:s-f3",
+    "subject": "alex@example.test"
+  },
+  "E0007": {
+    "event_id": "signin:s-f4",
+    "subject": "alex@example.test"
+  }
+}

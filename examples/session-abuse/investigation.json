@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "source": "m365",
+  "tenant": "11111111-1111-4111-8111-111111111111",
+  "notice": "Offline investigation leads; not proof of BEC, AITM, exfiltration or remediation.",
+  "warnings": [],
+  "events": [
+    {
+      "id": "signin:s-f0",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:00:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": false,
+      "ip": "192.0.2.10",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-f0"
+    },
+    {
+      "id": "signin:s-f1",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:01:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": false,
+      "ip": "192.0.2.10",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-f1"
+    },
+    {
+      "id": "signin:s-f2",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:02:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": false,
+      "ip": "192.0.2.10",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-f2"
+    },
+    {
+      "id": "signin:s-f3",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:03:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": false,
+      "ip": "192.0.2.10",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-f3"
+    },
+    {
+      "id": "signin:s-f4",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:04:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": false,
+      "ip": "192.0.2.10",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-f4"
+    },
+    {
+      "id": "signin:s-good1",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:06:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": true,
+      "ip": "192.0.2.10",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-good1"
+    },
+    {
+      "id": "signin:s-good2",
+      "tenant": "11111111-1111-4111-8111-111111111111",
+      "time": "2026-12-18T09:12:00+00:00",
+      "source": "entra",
+      "operation": "signin",
+      "actor": "alex@example.test",
+      "subject": "alex@example.test",
+      "success": true,
+      "ip": "198.51.100.21",
+      "destinations": [],
+      "delegate": null,
+      "context": {
+        "app": "Office 365 Exchange Online",
+        "device": {
+          "isManaged": false,
+          "operatingSystem": "Windows"
+        },
+        "conditional_access": "success"
+      },
+      "source_record_id": "s-good2"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F0001",
+      "rule_id": "M365-003",
+      "title": "Successful sign-ins from distinct IPs within 15 minutes",
+      "attack": null,
+      "subject": "alex@example.test",
+      "evidence_ids": [
+        "signin:s-good1",
+        "signin:s-good2"
+      ],
+      "disposition": "needs_review"
+    },
+    {
+      "id": "F0002",
+      "rule_id": "M365-004",
+      "title": "Repeated failed authentication within 10 minutes",
+      "attack": "T1110",
+      "subject": "alex@example.test",
+      "evidence_ids": [
+        "signin:s-f0",
+        "signin:s-f1",
+        "signin:s-f2",
+        "signin:s-f3",
+        "signin:s-f4"
+      ],
+      "disposition": "needs_review"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "signins.json",
+      "sha256": "b3151ebcd320520426f8072ced11ece42dd12cf0e9d7871f51214d4a927e6650"
+    },
+    {
+      "file": "audit.csv",
+      "sha256": "19e2ae24b40beb2ff1d0263ebfd350a04508f824d331675c7970aa89ed9e682d"
+    }
+  ]
+}

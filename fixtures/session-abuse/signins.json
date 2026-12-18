@@ -1,0 +1,116 @@
+{
+  "value": [
+    {
+      "id": "s-f0",
+      "createdDateTime": "2026-12-18T09:00:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 50126
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "s-f1",
+      "createdDateTime": "2026-12-18T09:01:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 50126
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "s-f2",
+      "createdDateTime": "2026-12-18T09:02:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 50126
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "s-f3",
+      "createdDateTime": "2026-12-18T09:03:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 50126
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "s-f4",
+      "createdDateTime": "2026-12-18T09:04:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 50126
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "s-good1",
+      "createdDateTime": "2026-12-18T09:06:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "192.0.2.10",
+      "status": {
+        "errorCode": 0
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    },
+    {
+      "id": "s-good2",
+      "createdDateTime": "2026-12-18T09:12:00Z",
+      "userPrincipalName": "alex@example.test",
+      "ipAddress": "198.51.100.21",
+      "status": {
+        "errorCode": 0
+      },
+      "appDisplayName": "Office 365 Exchange Online",
+      "correlationId": "not-a-session-identifier",
+      "conditionalAccessStatus": "success",
+      "deviceDetail": {
+        "isManaged": false,
+        "operatingSystem": "Windows"
+      }
+    }
+  ]
+}

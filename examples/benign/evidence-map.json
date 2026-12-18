@@ -1,0 +1,14 @@
+{
+  "E0001": {
+    "event_id": "audit:n-forward",
+    "subject": "alex@example.test"
+  },
+  "E0002": {
+    "event_id": "signin:n-s1",
+    "subject": "alex@example.test"
+  },
+  "E0003": {
+    "event_id": "signin:n-s2",
+    "subject": "alex@example.test"
+  }
+}
